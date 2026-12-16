@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="330" viewBox="0 0 1120 330" role="img" aria-labelledby="title desc">
+  <title id="title">置き配監視とLINE通知の構成</title>
+  <desc id="desc">カメラPiがMQTTを使って通知Piへ確定イベントを送り、通知Pi上のPythonプログラムがLINEへ通知する。補助サイトは独立した静的Webサイトとして公開する。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#325c80"/></marker>
+    <style>
+      .box{fill:#f4f8fb;stroke:#315c80;stroke-width:2;rx:14}
+      .label{font: bold 20px sans-serif;fill:#15324b}
+      .small{font:16px sans-serif;fill:#29465d}
+      .arrow{stroke:#325c80;stroke-width:3;marker-end:url(#arrow)}
+      .group{fill:#fff;stroke:#7c9db7;stroke-width:2;stroke-dasharray:8 6;rx:18}
+    </style>
+  </defs>
+  <rect class="group" x="18" y="22" width="330" height="270"/>
+  <text class="label" x="38" y="54">カメラPi（IP例）</text>
+  <rect class="box" x="48" y="83" width="270" height="72"/>
+  <text class="label" x="76" y="114">置き配監視</text>
+  <text class="small" x="76" y="139">検出・撤去を確定</text>
+  <rect class="box" x="48" y="184" width="270" height="72"/>
+  <text class="label" x="76" y="215">イベント画像</text>
+  <text class="small" x="76" y="240">必要に応じて保存</text>
+  <line class="arrow" x1="350" y1="119" x2="450" y2="119"/>
+  <text class="small" x="355" y="99">MQTTイベント</text>
+  <rect class="group" x="455" y="22" width="360" height="270"/>
+  <text class="label" x="475" y="54">通知Pi（IP例）</text>
+  <rect class="box" x="495" y="83" width="280" height="72"/>
+  <text class="label" x="536" y="114">Mosquitto</text>
+  <text class="small" x="536" y="139">MQTTブローカー</text>
+  <line class="arrow" x1="635" y1="157" x2="635" y2="182"/>
+  <rect class="box" x="495" y="189" width="280" height="72"/>
+  <text class="label" x="516" y="220">Python通知プログラム</text>
+  <text class="small" x="536" y="245">確定イベントだけを送信</text>
+  <line class="arrow" x1="820" y1="225" x2="900" y2="225"/>
+  <text class="small" x="824" y="205">HTTPS</text>
+  <rect class="box" x="905" y="105" width="195" height="115"/>
+  <text class="label" x="930" y="147">LINE Messaging</text>
+  <text class="label" x="950" y="174">API</text>
+  <text class="small" x="932" y="199">スマホへPush通知</text>
+</svg>

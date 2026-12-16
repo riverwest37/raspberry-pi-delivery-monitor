@@ -1,0 +1,22 @@
+site_name: 置き配監視システム 自作サポート
+site_description: Raspberry Piで置き配監視を自作するための補助サイト
+site_url: https://riverwest37.github.io/raspberry-pi-delivery-monitor/
+docs_dir: docs
+site_dir: site
+theme:
+  name: mkdocs
+nav:
+  - はじめに: index.md
+  - まず全体を知る: overview.md
+  - Raspberry Piで組み立てる:
+      - 作業全体の順番: build.md
+      - WindowsとPiの操作: terminal-basics.md
+      - 部品とOSの準備: parts-setup.md
+      - カメラと基準画像: camera-reference.md
+      - 領域と置き配判定: regions-detection.md
+      - 自動起動: autostart.md
+  - 動作を確かめる: verify.md
+  - 自分の玄関に合わせる: customize.md
+  - MQTTからLINE通知を自作する: line-mqtt.md
+  - 困ったとき: troubleshoot.md
+  - 書籍の章との対応: book-map.md
